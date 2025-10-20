@@ -1,0 +1,6 @@
+// Librarys
+@import "Loader/styles.scss";
+
+button {
+  @extend %button_loader;
+}

@@ -1,0 +1,13 @@
+// Library Styles
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+// Font Styles
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap");
+
+/* Component Styles */
+@import "./components/styles.scss";
+
+body {
+  font-size: 14px;
+  font-family: "Montserrat", sans-serif;
+}

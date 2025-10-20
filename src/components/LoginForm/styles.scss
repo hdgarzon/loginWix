@@ -1,0 +1,26 @@
+.login-form {
+  max-width: 350px;
+  margin-top: 2rem;
+  border: 1px solid #bdbdbd;
+
+  & input {
+    min-height: 35px;
+    padding: 0.35rem 0.65rem;
+  }
+
+  & .subtitle {
+    font-size: 14px;
+  }
+
+  & .btn-submit {
+    border: none;
+    outline: none;
+    min-height: 37px;
+    color: #ffffff;
+    background-color: #2f80ed;
+
+    &:disabled {
+      background-color: #bdbdbd;
+    }
+  }
+}
