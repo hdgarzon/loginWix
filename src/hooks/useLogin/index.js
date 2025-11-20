@@ -1,5 +1,5 @@
 // Librarys
-import { useMutation } from "react-query";
+import { useMutation } from "@tanstack/react-query";
 
 // Utils
 import login from "./login";

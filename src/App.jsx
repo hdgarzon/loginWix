@@ -1,5 +1,5 @@
 // Librarys
-import { QueryClient, QueryClientProvider } from "react-query";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 
 // Components
 import LoginForm from "./components/LoginForm";
